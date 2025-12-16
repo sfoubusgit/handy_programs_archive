@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Handy Programs Archive - A curated collection of useful desktop tools">
+    <title>Handy Programs Archive</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="site-title">
+                    <span class="title-main">Handy Programs Archive</span>
+                    <span class="title-subtitle">// Digital Tool Collection</span>
+                </h1>
+                <div class="header-decoration">
+                    <span class="decoration-line"></span>
+                    <span class="decoration-dot">●</span>
+                    <span class="decoration-line"></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Intro Section -->
+        <section class="intro-section">
+            <div class="intro-content">
+                <p class="intro-text">
+                    Welcome, digital wanderer. You've stumbled upon a carefully curated collection of 
+                    <span class="highlight">handy programs</span> that solve real problems without the 
+                    bloat, ads, or existential dread of modern software.
+                </p>
+                <p class="intro-text">
+                    Each tool here has been <span class="highlight">tested, approved, and packaged</span> 
+                    for your convenience. No subscriptions, no telemetry, no nonsense. Just programs that 
+                    do what they say on the tin.
+                </p>
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Programs Available</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Future Additions</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Free & Open</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs Grid -->
+        <section class="programs-section">
+            <h2 class="section-title">
+                <span class="section-number">01</span>
+                Available Programs
+            </h2>
+            
+            <div class="programs-grid">
+                <!-- Sticky Notes -->
+                <article class="program-card" data-program="sticky-notes">
+                    <div class="card-header">
+                        <div class="card-icon">📝</div>
+                        <div class="card-badge">Desktop App</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Sticky Notes</h3>
+                        <p class="card-description">
+                            A minimalist sticky notes application that lives on your desktop. 
+                            Create, organize, and never forget that brilliant idea you had at 3 AM. 
+                            Because your brain deserves a second hard drive.
+                        </p>
+                        <div class="card-note">
+                            <strong>Note:</strong> Run <code>SETUP.bat</code> first to install dependencies (one-time setup).
+                        </div>
+                        <ul class="card-features">
+                            <li>Lightweight & Fast</li>
+                            <li>Always on Top</li>
+                            <li>Multiple Notes</li>
+                            <li>No Cloud Required</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="sticky_notes_final.zip" class="download-btn" download>
+                            <span class="btn-text">Download</span>
+                            <span class="btn-icon">↓</span>
+                        </a>
+                        <span class="file-size">~2.5 MB</span>
+                    </div>
+                </article>
+
+                <!-- PNG to WEBP Converter -->
+                <article class="program-card" data-program="converter">
+                    <div class="card-header">
+                        <div class="card-icon">🔄</div>
+                        <div class="card-badge">Batch Tool</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">PNG→WEBP Converter</h3>
+                        <p class="card-description">
+                            Convert your PNG and JPG images to WEBP format in bulk. 
+                            Because life's too short to convert images one at a time, 
+                            and your storage space deserves better.
+                        </p>
+                        <ul class="card-features">
+                            <li>Batch Processing</li>
+                            <li>GUI Interface</li>
+                            <li>Quality Control</li>
+                            <li>Progress Tracking</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="PNG-WEBP-Converter.zip" class="download-btn" download>
+                            <span class="btn-text">Download</span>
+                            <span class="btn-icon">↓</span>
+                        </a>
+                        <span class="file-size">~500 KB</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <span class="footer-label">Archive Status:</span>
+                    <span class="footer-value">Active Collection</span>
+                </p>
+                <p class="footer-text">
+                    <span class="footer-label">Last Updated:</span>
+                    <span class="footer-value" id="lastUpdated"></span>
+                </p>
+                <p class="footer-note">
+                    More programs coming soon. This archive grows organically, 
+                    like a digital garden of useful tools.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
